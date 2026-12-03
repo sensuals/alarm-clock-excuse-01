@@ -6,8 +6,9 @@
 
 One line from an alarm clock explaining why it did not wake
 its owner, written to `/output/entry.txt` by `main.py`. The
-owner fakes being awake every morning. The clock noticed,
-kept count, and finally answered in kind.
+owner sleepwalked at 3 a.m. and locked the clock in the
+fridge. The clock rang anyway, beside the milk, where no
+one could hear it.
 
 ## Run it
 

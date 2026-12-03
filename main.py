@@ -2,19 +2,21 @@
 
 The contest wants one line, at most 100 characters, spoken by
 the alarm clock itself: why it failed to wake its owner. The
-line below won an internal pairwise tournament against pools
-built from other premise families, then passed a duplicate
-check against hundreds of rival entries. Its mirror structure
-is the joke: the owner fakes being awake every morning, so
-the clock returns the favor and fakes ringing, with the
-punch landing on the final word.
+first version of this entry, a mirror joke about faked
+ringing, placed mid-field in round 2. The line below replaced
+it after a fresh pairwise tournament against the round 2
+board and the strongest rival entries: the owner sleepwalked
+at 3 a.m. and locked the clock in the fridge, and the clock
+did its job anyway, ringing beside the milk where no one
+could hear it. The cause is physical, the picture lands on
+the first read, and the punch closes on the final word.
 """
 
 import os
 
 ENTRY = (
-    "He fakes being awake for me every morning. "
-    "Today I returned the favor and faked ringing."
+    "You sleepwalked at 3 and locked me in the fridge. "
+    "I rang beside the milk."
 )
 OUTPUT_NAME = "entry.txt"
 MAX_CHARS = 100
